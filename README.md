@@ -274,6 +274,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/aroravansh-cyber/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
 | ------- |
@@ -372,4 +373,8 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aroravansh-cyber/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aroravansh-cyber/leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
