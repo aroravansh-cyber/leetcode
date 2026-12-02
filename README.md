@@ -44,6 +44,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aroravansh-cyber/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0806-number-of-lines-to-write-string](https://github.com/aroravansh-cyber/leetcode/tree/master/0806-number-of-lines-to-write-string) |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aroravansh-cyber/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/aroravansh-cyber/leetcode/tree/master/1357-apply-discount-every-n-orders) |
@@ -72,6 +73,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0012-integer-to-roman](https://github.com/aroravansh-cyber/leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aroravansh-cyber/leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/aroravansh-cyber/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aroravansh-cyber/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/aroravansh-cyber/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aroravansh-cyber/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -131,6 +133,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/aroravansh-cyber/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0093-restore-ip-addresses](https://github.com/aroravansh-cyber/leetcode/tree/master/0093-restore-ip-addresses) |
 | [0806-number-of-lines-to-write-string](https://github.com/aroravansh-cyber/leetcode/tree/master/0806-number-of-lines-to-write-string) |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aroravansh-cyber/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aroravansh-cyber/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -207,6 +210,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0016-3sum-closest](https://github.com/aroravansh-cyber/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aroravansh-cyber/leetcode/tree/master/0018-4sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aroravansh-cyber/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2747-count-zero-request-servers](https://github.com/aroravansh-cyber/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aroravansh-cyber/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -267,16 +271,19 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aroravansh-cyber/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aroravansh-cyber/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aroravansh-cyber/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/aroravansh-cyber/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
