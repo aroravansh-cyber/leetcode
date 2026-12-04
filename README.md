@@ -141,6 +141,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aroravansh-cyber/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aroravansh-cyber/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aroravansh-cyber/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aroravansh-cyber/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -177,6 +178,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0189-rotate-array](https://github.com/aroravansh-cyber/leetcode/tree/master/0189-rotate-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aroravansh-cyber/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aroravansh-cyber/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aroravansh-cyber/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
