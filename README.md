@@ -141,6 +141,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aroravansh-cyber/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aroravansh-cyber/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/aroravansh-cyber/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/aroravansh-cyber/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aroravansh-cyber/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -228,6 +229,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | ------- |
 | [0020-valid-parentheses](https://github.com/aroravansh-cyber/leetcode/tree/master/0020-valid-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/aroravansh-cyber/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -305,6 +307,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aroravansh-cyber/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/aroravansh-cyber/leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/aroravansh-cyber/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |
