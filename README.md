@@ -142,6 +142,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0093-restore-ip-addresses](https://github.com/aroravansh-cyber/leetcode/tree/master/0093-restore-ip-addresses) |
 | [0806-number-of-lines-to-write-string](https://github.com/aroravansh-cyber/leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/aroravansh-cyber/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aroravansh-cyber/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aroravansh-cyber/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
