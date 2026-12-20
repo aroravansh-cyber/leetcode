@@ -57,6 +57,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aroravansh-cyber/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/aroravansh-cyber/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/aroravansh-cyber/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/aroravansh-cyber/leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/aroravansh-cyber/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/aroravansh-cyber/leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -256,6 +257,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aroravansh-cyber/leetcode/tree/master/0020-valid-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/aroravansh-cyber/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aroravansh-cyber/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -358,6 +360,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/aroravansh-cyber/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aroravansh-cyber/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
