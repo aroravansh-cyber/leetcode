@@ -114,6 +114,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0013-roman-to-integer](https://github.com/aroravansh-cyber/leetcode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/aroravansh-cyber/leetcode/tree/master/0029-divide-two-integers) |
 | [0189-rotate-array](https://github.com/aroravansh-cyber/leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/aroravansh-cyber/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aroravansh-cyber/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/aroravansh-cyber/leetcode/tree/master/1201-ugly-number-iii) |
@@ -496,4 +497,8 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/aroravansh-cyber/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aroravansh-cyber/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
