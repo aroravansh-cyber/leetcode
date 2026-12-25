@@ -117,6 +117,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0319-bulb-switcher](https://github.com/aroravansh-cyber/leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aroravansh-cyber/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/aroravansh-cyber/leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aroravansh-cyber/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aroravansh-cyber/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -312,10 +313,12 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/aroravansh-cyber/leetcode/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aroravansh-cyber/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0672-bulb-switcher-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aroravansh-cyber/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -326,6 +329,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aroravansh-cyber/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0672-bulb-switcher-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/aroravansh-cyber/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/aroravansh-cyber/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/aroravansh-cyber/leetcode/tree/master/1267-count-servers-that-communicate) |
