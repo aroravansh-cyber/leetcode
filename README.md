@@ -129,6 +129,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aroravansh-cyber/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aroravansh-cyber/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aroravansh-cyber/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/aroravansh-cyber/leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -171,6 +172,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aroravansh-cyber/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aroravansh-cyber/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aroravansh-cyber/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/aroravansh-cyber/leetcode/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/aroravansh-cyber/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -364,6 +366,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [3360-stone-removal-game](https://github.com/aroravansh-cyber/leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aroravansh-cyber/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/aroravansh-cyber/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aroravansh-cyber/leetcode/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
