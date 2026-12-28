@@ -416,6 +416,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0511-game-play-analysis-i](https://github.com/aroravansh-cyber/leetcode/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/aroravansh-cyber/leetcode/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/aroravansh-cyber/leetcode/tree/master/0620-not-boring-movies) |
+| [1757-recyclable-and-low-fat-products](https://github.com/aroravansh-cyber/leetcode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Tree
 |  |
 | ------- |
