@@ -40,6 +40,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | [0018-4sum](https://github.com/aroravansh-cyber/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aroravansh-cyber/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/aroravansh-cyber/leetcode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/aroravansh-cyber/leetcode/tree/master/0035-search-insert-position) |
 | [0189-rotate-array](https://github.com/aroravansh-cyber/leetcode/tree/master/0189-rotate-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aroravansh-cyber/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aroravansh-cyber/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -188,6 +189,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aroravansh-cyber/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/aroravansh-cyber/leetcode/tree/master/0035-search-insert-position) |
 | [1201-ugly-number-iii](https://github.com/aroravansh-cyber/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aroravansh-cyber/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aroravansh-cyber/leetcode/tree/master/3934-smallest-unique-subarray) |
