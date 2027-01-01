@@ -193,6 +193,7 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aroravansh-cyber/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/aroravansh-cyber/leetcode/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/aroravansh-cyber/leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/aroravansh-cyber/leetcode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aroravansh-cyber/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3934-smallest-unique-subarray](https://github.com/aroravansh-cyber/leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -536,4 +537,8 @@ This repository contains my solutions to LeetCode problems as I practice Data St
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aroravansh-cyber/leetcode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aroravansh-cyber/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
